@@ -14,8 +14,8 @@ A design constraint - I wanted the code to strictly follow the MVC (Model - View
 this actually saved me time making refactors and changes easier. The articles will also keep to that order, as some elements of the game are needed to understand others.
 
 
-1. Track model, timing
-2. Car Physics
+1. [[Track model, timing|1.--Track-model-and-timing]]
+2. [[Car Physics|2.--Car-physics]]
 3. CPU cars
 4. Collisions
 5. Rendering : 2D vs WebGL, context layering
