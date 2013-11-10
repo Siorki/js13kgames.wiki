@@ -1,8 +1,7 @@
-
 Staccato was my contribution to the 2013 edition of [js13games](http://www.js13kgames.com). It ranked #8 in the desktop category.
 This series of articles describe how it was made and the inner workings of the game.
 
-![Screenshot](https://raw.github.com/Siorki/js13kgames/master/2013%20-%20staccato/wiki_images/staccato_400x250.png) 
+![Screenshot](https://raw.github.com/Siorki/js13kgames/master/2013%20-%20staccato/wiki_images/screenshot_ingame_bar.png) 
 
 ## Overview and context
 
